@@ -1,0 +1,7 @@
+# Build directory
+build/
+cmake-build-*/
+
+# Editor backups
+*~
+*.bak
